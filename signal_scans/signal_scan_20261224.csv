@@ -1,3 +1,3 @@
 scan_timestamp_ct,date,asset_type,universe,rank,ticker,company_name,price,price_change_pct,signal,close,change_pct,rsi,puddle
-2026-12-24T13:48:00-06:00,2026-12-24,Stock,"S&P500,NASDAQ100",S34/N20,INTC,Intel Corp,57.07,-1.6,Puddle,57.07,-1.6,47.29,"1st: MA20, 10% cash"
-2026-12-24T13:48:00-06:00,2026-12-24,Stock,NASDAQ100,93,RKLB,Rocket Lab Corporation Common Stock,56.44,-1.66,Puddle,56.44,-1.67,50.98,"1st: MA20, 10% cash"
+2026-12-24T17:56:00-06:00,2026-12-24,Stock,"S&P500,NASDAQ100",S34/N20,INTC,Intel Corp,57.07,-1.6,Puddle,57.07,-1.6,47.29,"1st: MA20, 10% cash"
+2026-12-24T17:56:00-06:00,2026-12-24,Stock,NASDAQ100,93,RKLB,Rocket Lab Corporation Common Stock,56.44,-1.66,Puddle,56.44,-1.67,50.98,"1st: MA20, 10% cash"
